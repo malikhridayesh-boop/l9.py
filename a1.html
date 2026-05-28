@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>array</h1>
+    <button onclick="f1()"> Sort</button>
+    <button onclick="f2()"> Reverse</button>
+    <p id="result">
+    <script>
+        var friends=["radha", "hridayesh", "prekshit", "aryan"]
+        document.write("array: ",friends)
+        function f1(){
+            friends.sort()
+        document.getElementById("result").innerHTML="sorted array: "+ friends
+        }
+        function f2() {
+        friends.reverse()
+            document.getElementById("result").innerHTML = "reversed array: " + friends
+        }
+    </script>
+    </p>
+</body>
+</html>
